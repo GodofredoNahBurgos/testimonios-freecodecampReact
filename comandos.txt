@@ -1,0 +1,5 @@
+
+
+Eliminamos reportWebVitals y setupTest
+Se boran en index.js tambien
+Eliminamos apptest
